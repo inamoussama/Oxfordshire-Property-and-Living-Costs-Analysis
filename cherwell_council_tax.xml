@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CouncilTaxCharges district="Cherwell" year="2025-2026">
+
+  <Town name="Adderbury">
+    <CouncilTaxCharges>
+      <Band letter="A">1610.78</Band>
+      <Band letter="B">1879.23</Band>
+      <Band letter="C">2147.69</Band>
+      <Band letter="D">2416.16</Band>
+      <Band letter="E">2953.09</Band>
+      <Band letter="F">3490.00</Band>
+      <Band letter="G">4026.94</Band>
+      <Band letter="H">4832.32</Band>
+    </CouncilTaxCharges>
+  </Town>
+
+  <Town name="Banbury">
+    <CouncilTaxCharges>
+      <Band letter="A">1656.91</Band>
+      <Band letter="B">1933.06</Band>
+      <Band letter="C">2209.20</Band>
+      <Band letter="D">2485.36</Band>
+      <Band letter="E">3037.66</Band>
+      <Band letter="F">3589.96</Band>
+      <Band letter="G">4142.27</Band>
+      <Band letter="H">4970.72</Band>
+    </CouncilTaxCharges>
+  </Town>
+
+  <Town name="Bicester">
+    <CouncilTaxCharges>
+      <Band letter="A">1661.70</Band>
+      <Band letter="B">1938.64</Band>
+      <Band letter="C">2215.59</Band>
+      <Band letter="D">2492.54</Band>
+      <Band letter="E">3046.44</Band>
+      <Band letter="F">3600.33</Band>
+      <Band letter="G">4154.24</Band>
+      <Band letter="H">4985.08</Band>
+    </CouncilTaxCharges>
+  </Town>
+
+  <Town name="Bloxham">
+    <CouncilTaxCharges>
+      <Band letter="A">1614.59</Band>
+      <Band letter="B">1883.68</Band>
+      <Band letter="C">2152.78</Band>
+      <Band letter="D">2421.88</Band>
+      <Band letter="E">2960.08</Band>
+      <Band letter="F">3498.26</Band>
+      <Band letter="G">4036.47</Band>
+      <Band letter="H">4843.76</Band>
+    </CouncilTaxCharges>
+  </Town>
+
+  <Town name="Bodicote">
+    <CouncilTaxCharges>
+      <Band letter="A">1594.11</Band>
+      <Band letter="B">1859.79</Band>
+      <Band letter="C">2125.47</Band>
+      <Band letter="D">2391.16</Band>
+      <Band letter="E">2922.53</Band>
+      <Band letter="F">3453.89</Band>
+      <Band letter="G">3985.27</Band>
+      <Band letter="H">4782.32</Band>
+    </CouncilTaxCharges>
+  </Town>
+
+  <Town name="Cropredy">
+    <CouncilTaxCharges>
+      <Band letter="A">1601.34</Band>
+      <Band letter="B">1868.23</Band>
+      <Band letter="C">2135.11</Band>
+      <Band letter="D">2402.01</Band>
+      <Band letter="E">2935.79</Band>
+      <Band letter="F">3469.56</Band>
+      <Band letter="G">4003.35</Band>
+      <Band letter="H">4804.02</Band>
+    </CouncilTaxCharges>
+  </Town>
+
+  <Town name="Deddington">
+    <CouncilTaxCharges>
+      <Band letter="A">1616.37</Band>
+      <Band letter="B">1885.76</Band>
+      <Band letter="C">2155.15</Band>
+      <Band letter="D">2424.55</Band>
+      <Band letter="E">2963.34</Band>
+      <Band letter="F">3502.12</Band>
+      <Band letter="G">4040.92</Band>
+      <Band letter="H">4849.10</Band>
+    </CouncilTaxCharges>
+  </Town>
+
+  <Town name="Hook Norton">
+    <CouncilTaxCharges>
+      <Band letter="A">1621.27</Band>
+      <Band letter="B">1891.48</Band>
+      <Band letter="C">2161.68</Band>
+      <Band letter="D">2431.90</Band>
+      <Band letter="E">2972.32</Band>
+      <Band letter="F">3512.74</Band>
+      <Band letter="G">4053.17</Band>
+      <Band letter="H">4863.80</Band>
+    </CouncilTaxCharges>
+  </Town>
+
+  <Town name="Kidlington">
+    <CouncilTaxCharges>
+      <Band letter="A">1685.12</Band>
+      <Band letter="B">1965.97</Band>
+      <Band letter="C">2246.82</Band>
+      <Band letter="D">2527.68</Band>
+      <Band letter="E">3089.39</Band>
+      <Band letter="F">3651.09</Band>
+      <Band letter="G">4212.80</Band>
+      <Band letter="H">5055.36</Band>
+    </CouncilTaxCharges>
+  </Town>
+
+  <Town name="Launton">
+    <CouncilTaxCharges>
+      <Band letter="A">1624.26</Band>
+      <Band letter="B">1894.96</Band>
+      <Band letter="C">2165.67</Band>
+      <Band letter="D">2436.38</Band>
+      <Band letter="E">2977.80</Band>
+      <Band letter="F">3519.21</Band>
+      <Band letter="G">4060.64</Band>
+      <Band letter="H">4872.76</Band>
+    </CouncilTaxCharges>
+  </Town>
+
+</CouncilTaxCharges>
